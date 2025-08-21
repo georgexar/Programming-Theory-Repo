@@ -14,7 +14,7 @@ public class ShapeClickHandler : MonoBehaviour
 
     private void OnMouseDown()
     {
-        Debug.Log("Something");
+       
         if (shape != null)
         {
             // Polymorphism in action: calls the correct DisplayInfo depending on subclass
